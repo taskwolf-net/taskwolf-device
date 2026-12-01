@@ -1,7 +1,7 @@
 plugins {
   id("java")
   id("maven-publish")
-  id("io.freefair.lombok") version "9.8.2"
+  id("io.freefair.lombok") version "9.8.3"
 }
 
 group = "net.taskwolf"
@@ -32,7 +32,7 @@ dependencies {
 
   compileOnly("com.google.inject:guice:7.0.0")
 
-  compileOnly("com.google.guava:guava:33.7.2-jre")
+  compileOnly("com.google.guava:guava:33.8.0-jre")
 
   compileOnly("org.projectlombok:lombok:1.18.48")
   annotationProcessor("org.projectlombok:lombok:1.18.48")
@@ -46,13 +46,13 @@ dependencies {
 
   compileOnly("io.jsonwebtoken:jjwt:0.13.0")
 
-  compileOnly("org.springframework.boot:spring-boot-starter-web:4.1.2")
+  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.0")
 
   implementation("org.java-websocket:Java-WebSocket:1.6.0")
 
-  implementation("com.google.auth:google-auth-library-oauth2-http:1.55.0")
+  implementation("com.google.auth:google-auth-library-oauth2-http:1.58.0")
 
-  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261011.1")
+  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
 
   implementation("com.google.zxing:core:3.5.4")
   implementation("com.google.zxing:javase:3.5.4")
