@@ -41,21 +41,21 @@ dependencies {
 
   compileOnly("com.datastax.oss:java-driver-core:4.17.0")
 
-  compileOnly("org.json:json:20260814")
+  compileOnly("org.json:json:20261213")
   compileOnly("commons-io:commons-io:2.22.0")
 
   compileOnly("io.jsonwebtoken:jjwt:0.13.0")
 
-  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.0")
+  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.1")
 
-  implementation("org.java-websocket:Java-WebSocket:1.6.0")
+  implementation("org.java-websocket:Java-WebSocket:1.6.1")
 
-  implementation("com.google.auth:google-auth-library-oauth2-http:1.58.0")
+  implementation("com.google.auth:google-auth-library-oauth2-http:1.61.0")
 
-  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
+  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261228.1")
 
-  implementation("com.google.zxing:core:3.5.4")
-  implementation("com.google.zxing:javase:3.5.4")
+  implementation("com.google.zxing:core:3.6.0")
+  implementation("com.google.zxing:javase:3.6.0")
 }
 
 tasks.test {
